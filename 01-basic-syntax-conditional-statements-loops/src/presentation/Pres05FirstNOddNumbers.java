@@ -1,4 +1,5 @@
 void main() {
+    IO.print("Please select first odd numbers count: ");
     String input = IO.readln();
     int oddsCount = Integer.parseInt(input);
 
