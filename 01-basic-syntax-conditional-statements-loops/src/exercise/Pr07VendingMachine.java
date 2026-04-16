@@ -17,14 +17,14 @@ void main() {
         input = SCANNER.nextLine();
     }
 
-    input = SCANNER.next();
+    input = SCANNER.nextLine();
 
     while (!input.equals("End")) {
 
         double productPrice = 0d;
         String result = "";
-//        TODO: why necessary?
-        boolean isValidProduct = true; // important flag
+        // flag in order to avoid default 0d productPrice check and take into account invalid input
+        boolean isValidProduct = true;
 
         switch (input) {
             case "Nuts":
@@ -49,10 +49,17 @@ void main() {
         }
 
         // w/out flag check will continue to assign values to result for products with default 0 price
-        if (coinsSum >= productPrice && isValidProduct) {
+
+        if (!isValidProduct) {
+//            empty body just for the sake of it, and verbose && isValidProduct checks
+        } else if (coinsSum >= productPrice
+//                && isValidProduct
+        ) {
             result = String.format("Purchased %s", input);
             coinsSum -= productPrice;
-        } else if (coinsSum < productPrice && isValidProduct) {
+        } else if (coinsSum < productPrice
+//                && isValidProduct
+        ) {
             result = "Sorry, not enough money";
         }
 
