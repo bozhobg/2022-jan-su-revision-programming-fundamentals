@@ -16,7 +16,7 @@ void main() {
      2 * 1.1 = 2.2
      2 * 11 / 10 = 2 + 1
      */
-    
+
     double sumNeeded = ((studentsCount * 11 / 10 + 1) * lightsaberPrice) + // TODO: lightsaber count rounded up to next integer
             ((studentsCount - (studentsCount / 6)) * beltPrice) +
             studentsCount * robePrice;
