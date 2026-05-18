@@ -42,7 +42,7 @@ void main() {
                 break;
 
             case "Status":
-                printSectionsNeedingRepair(status, maxHealth);
+                printSectionsCountNeedingRepair(status, maxHealth);
                 break;
         }
 
@@ -62,7 +62,7 @@ private int calculateSum(int[] ship) {
     return sum;
 }
 
-private void printSectionsNeedingRepair(int[] status, int maxHealth) {
+private void printSectionsCountNeedingRepair(int[] status, int maxHealth) {
     int repairCount = 0;
 
     for (int s : status) if (1d * s / maxHealth < 0.2) repairCount++;
