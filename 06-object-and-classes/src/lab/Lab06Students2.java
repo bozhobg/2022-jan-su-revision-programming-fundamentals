@@ -1,4 +1,4 @@
-static class Student {
+class Student {
     private String firstName;
     private String lastName;
     private int age;
@@ -84,6 +84,9 @@ private void changeByUpdatingExistingObject(List<Student> students, Predicate<St
     } else {
 //            by changing field properties (state) of (existing object) student in the list
         existing.setAge(newStudent.getAge());
+//        Since nested class is member of the top level class and both have access to their private methods
+//        Main static method has access to the members of the non-static nested class
+        existing.age = newStudent.age;
         existing.setTown(newStudent.getTown());
     }
 }
