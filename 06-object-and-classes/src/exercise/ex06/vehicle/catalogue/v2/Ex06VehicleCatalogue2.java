@@ -9,6 +9,9 @@ public class Ex06VehicleCatalogue2 {
         List<Vehicle> vehicles = readVehicles();
         printDataForModelsInput(vehicles);
         printAverageHorsepower(vehicles);
+
+//        Returns Child class, although list generic type is defined as Parent class, elements are added as new Child instances
+//        vehicles.forEach(v -> IO.println(v.getClass()));
     }
 
     private void printAverageHorsepower(List<Vehicle> vehicles) {
@@ -35,8 +38,8 @@ public class Ex06VehicleCatalogue2 {
             for (Vehicle v : vehicles) {
                 if (v.getModel().equals(input)) {
 //                    TODO: toString() { super.toString() } : parent.getClass() -> gets Child type(as initialized and added to the collections)
+//                    IO.println(v.getClass().getSimpleName());
                     IO.println(v);
-                    IO.println(v.getClass().getSimpleName());
                     break;
                 }
             }
