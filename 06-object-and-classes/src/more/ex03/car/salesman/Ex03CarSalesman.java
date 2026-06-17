@@ -3,7 +3,7 @@ package more.ex03.car.salesman;
 import java.util.ArrayList;
 import java.util.List;
 
-public class Ex03CarSalesman {
+class Ex03CarSalesman {
     void main() {
         List<Engine> engines = readEngines(Integer.parseInt(IO.readln()));
         List<Car> cars = readCars(Integer.parseInt(IO.readln()), engines);
